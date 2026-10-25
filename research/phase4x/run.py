@@ -254,6 +254,8 @@ def main() -> dict:
     import sklearn
     import xgboost
 
+import utils.transport
+import utils.session
     arm_labels = {
         "logistic": "Logistic regression (registered Phase 4R model)",
         "xgboost": "XGBoost, fixed hyperparameters",
