@@ -317,6 +317,8 @@ def main() -> dict:
     import sklearn
     import xgboost
 
+import utils.transport
+import utils.session
     out = {
         "schema": "enagis-phase4n-evaluation-v1",
         "generated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
